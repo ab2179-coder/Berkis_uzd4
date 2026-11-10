@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Berkis_uzd4", "Berkis_uzd4\Berkis_uzd4.csproj", "{576DDA8B-FF50-480A-B410-F10C18364FD3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{576DDA8B-FF50-480A-B410-F10C18364FD3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{576DDA8B-FF50-480A-B410-F10C18364FD3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{576DDA8B-FF50-480A-B410-F10C18364FD3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{576DDA8B-FF50-480A-B410-F10C18364FD3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D428CB8C-ECB8-4E4D-906E-F663F9749F41}
+	EndGlobalSection
+EndGlobal
